@@ -2,8 +2,6 @@
 
 Data & AI Engineer · *Solving problems, one hold at a time.*
 
-I build data pipelines, analytics tools, and practical AI workflows that turn messy data into clear decisions.
-
 ### Skills
 
 **Data** · `Python` `SQL` `PostgreSQL` `Pandas` `NumPy`  
