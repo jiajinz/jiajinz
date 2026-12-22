@@ -1,4 +1,4 @@
-# JiaJin Zhou
+# Jia Jin
 
 Data & AI Engineer · *Solving problems, one hold at a time.*
 
