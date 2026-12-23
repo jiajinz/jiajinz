@@ -1,13 +1,8 @@
 # Jia Jin
 
-Data & AI Engineer · *Solving problems, one hold at a time.*
+Data & AI Engineer
+*Solving problems, one hold at a time.*
 
-### Skills
-
-**Data** · `Python` `SQL` `PostgreSQL` `Pandas` `NumPy`  
-**Analytics** · `Plotly` `Streamlit` `Power BI` `Tableau` `Excel` `Jupyter`  
-**AI / ML** · `LLM APIs` `RAG` `LangChain` `scikit-learn`  
-**Engineering** · `Git` `GitHub Actions` `pytest` `Docker` `APIs` `Linux / Bash`
 
 ### Projects
 
